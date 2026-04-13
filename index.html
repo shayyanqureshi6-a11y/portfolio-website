@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Professional portfolio and blog of Alex Morgan — Full-Stack Developer specializing in modern web applications.">
+    <meta name="author" content="Alex Morgan">
+    <title>Alex Morgan — Full-Stack Developer Portfolio</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Skip to main content link for accessibility -->
+    <a href="#main-content" class="skip-link">Skip to main content</a>
+
+    <!-- ===== HEADER / NAVIGATION ===== -->
+    <header class="site-header" role="banner">
+        <div class="container header-inner">
+            <a href="#home" class="logo" aria-label="Alex Morgan homepage">AM<span class="logo-dot">.</span></a>
+            <button class="hamburger" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="primary-nav">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+            <nav id="primary-nav" class="primary-nav" role="navigation" aria-label="Primary navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active">Home</a></li>
+                    <li><a href="#about" class="nav-link">About</a></li>
+                    <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+                    <li><a href="#blog" class="nav-link">Blog</a></li>
+                    <li><a href="#contact" class="nav-link">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main id="main-content">
+
+        <!-- ===== HOME SECTION ===== -->
+        <section id="home" class="section hero-section" aria-label="Introduction">
+            <div class="container hero-content fade-in">
+                <p class="hero-eyebrow">Hello, I'm</p>
+                <h1 class="hero-title">Alex Morgan</h1>
+                <p class="hero-subtitle">Full-Stack Developer &amp; UI/UX Enthusiast crafting clean, accessible, and performant web experiences.</p>
+                <a href="#portfolio" class="btn btn-primary">View My Work</a>
+            </div>
+        </section>
+
+        <!-- ===== ABOUT SECTION ===== -->
+        <section id="about" class="section about-section" aria-label="About me">
+            <div class="container">
+                <h2 class="section-title fade-in">About Me</h2>
+                <div class="about-grid fade-in">
+                    <div class="about-text">
+                        <h3>Professional Background</h3>
+                        <p>I am a full-stack developer with over six years of experience designing and building web applications for startups, agencies, and enterprise clients. My approach blends clean architecture with intuitive user interfaces, ensuring every project is both technically robust and delightful to use.</p>
+                        <h3>Education</h3>
+                        <p>B.Sc. in Computer Science — University of Technology (2018). Certified AWS Solutions Architect. Ongoing professional development through conferences, open-source contributions, and mentorship programs.</p>
+                    </div>
+                    <div class="about-skills">
+                        <h3>Skills</h3>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>HTML5 &amp; CSS3</span><span>95%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="95" aria-valuemin="0" aria-valuemax="100" aria-label="HTML5 and CSS3 proficiency 95 percent">
+                                <div class="skill-fill" style="--fill: 95%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>JavaScript</span><span>90%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100" aria-label="JavaScript proficiency 90 percent">
+                                <div class="skill-fill" style="--fill: 90%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>React &amp; Node.js</span><span>85%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100" aria-label="React and Node.js proficiency 85 percent">
+                                <div class="skill-fill" style="--fill: 85%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>UI/UX Design</span><span>80%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100" aria-label="UI/UX Design proficiency 80 percent">
+                                <div class="skill-fill" style="--fill: 80%"></div>
+                            </div>
+                        </div>
+                        <div class="skill">
+                            <div class="skill-header">
+                                <span>Cloud &amp; DevOps</span><span>75%</span>
+                            </div>
+                            <div class="skill-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100" aria-label="Cloud and DevOps proficiency 75 percent">
+                                <div class="skill-fill" style="--fill: 75%"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== PORTFOLIO SECTION ===== -->
+        <section id="portfolio" class="section portfolio-section" aria-label="Portfolio">
+            <div class="container">
+                <h2 class="section-title fade-in">Portfolio</h2>
+                <div class="portfolio-grid">
+                    <article class="project-card fade-in" aria-label="Project: TaskFlow Dashboard">
+                        <div class="card-image">
+                            <img src="https://picsum.photos/seed/project1/600/400" alt="Screenshot of TaskFlow productivity dashboard showing task lists and analytics charts" loading="lazy" width="600" height="400">
+                        </div>
+                        <div class="card-body">
+                            <h3>TaskFlow Dashboard</h3>
+                            <p>A real-time productivity dashboard built with vanilla JavaScript and WebSocket integration. Features drag-and-drop task management, analytics charts, and team collaboration tools.</p>
+                        </div>
+                    </article>
+                    <article class="project-card fade-in" aria-label="Project: GreenLeaf E-Commerce">
+                        <div class="card-image">
+                            <img src="https://picsum.photos/seed/project2/600/400" alt="Screenshot of GreenLeaf e-commerce store displaying sustainable products in a card grid layout" loading="lazy" width="600" height="400">
+                        </div>
+                        <div class="card-body">
+                            <h3>GreenLeaf E-Commerce</h3>
+                            <p>A fully responsive e-commerce platform for sustainable products. Includes filtered search, a shopping cart with local-storage persistence, and Stripe checkout integration.</p>
+                        </div>
+                    </article>
+                    <article class="project-card fade-in" aria-label="Project: MediConnect Portal">
+                        <div class="card-image">
+                            <img src="https://picsum.photos/seed/project3/600/400" alt="Screenshot of MediConnect patient portal showing appointment scheduling calendar and patient records" loading="lazy" width="600" height="400">
+                        </div>
+                        <div class="card-body">
+                            <h3>MediConnect Portal</h3>
+                            <p>A HIPAA-compliant patient portal with appointment scheduling, secure messaging, and medical record access. Built with accessibility and data privacy as primary design principles.</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== BLOG LISTING SECTION ===== -->
+        <section id="blog" class="section blog-section" aria-label="Blog">
+            <div class="container">
+                <h2 class="section-title fade-in">Blog</h2>
+                <div class="blog-grid">
+                    <article class="blog-card fade-in">
+                        <time datetime="2025-06-01">June 1, 2025</time>
+                        <h3><a href="#" class="blog-title-link" data-post="post-1">The Future of Semantic HTML</a></h3>
+                        <p>Exploring why semantic markup matters more than ever for accessibility, SEO, and maintainable codebases in modern web development.</p>
+                        <a href="#" class="read-more" data-post="post-1" aria-label="Read full article: The Future of Semantic HTML">Read More &rarr;</a>
+                    </article>
+                    <article class="blog-card fade-in">
+                        <time datetime="2025-05-15">May 15, 2025</time>
+                        <h3><a href="#" class="blog-title-link" data-post="post-2">CSS Grid vs. Flexbox: A Practical Guide</a></h3>
+                        <p>A hands-on comparison of CSS Grid and Flexbox with real-world layout examples to help you choose the right tool for each scenario.</p>
+                        <a href="#" class="read-more" data-post="post-2" aria-label="Read full article: CSS Grid vs. Flexbox">Read More &rarr;</a>
+                    </article>
+                    <article class="blog-card fade-in">
+                        <time datetime="2025-04-28">April 28, 2025</time>
+                        <h3><a href="#" class="blog-title-link" data-post="post-3">Building Accessible Forms from Scratch</a></h3>
+                        <p>Step-by-step instructions for creating fully accessible, WCAG 2.1 AA compliant forms using only HTML5, CSS3, and vanilla JavaScript.</p>
+                        <a href="#" class="read-more" data-post="post-3" aria-label="Read full article: Building Accessible Forms from Scratch">Read More &rarr;</a>
+                    </article>
+                    <article class="blog-card fade-in">
+                        <time datetime="2025-04-10">April 10, 2025</time>
+                        <h3><a href="#" class="blog-title-link" data-post="post-4">Performance Optimization Without Frameworks</a></h3>
+                        <p>Practical techniques for achieving blazing-fast load times using native browser APIs, lazy loading, and efficient asset management.</p>
+                        <a href="#" class="read-more" data-post="post-4" aria-label="Read full article: Performance Optimization Without Frameworks">Read More &rarr;</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== SINGLE BLOG POST SECTION ===== -->
+        <section id="blog-post" class="section blog-post-section" aria-label="Blog post" hidden>
+            <div class="container">
+                <button class="btn btn-back" aria-label="Return to blog listing">&larr; Back to Blog</button>
+                <article class="blog-post-content fade-in">
+                    <header class="post-header">
+                        <time datetime="2025-06-01">June 1, 2025</time>
+                        <h2 id="post-title">The Future of Semantic HTML</h2>
+                    </header>
+                    <div class="post-body" id="post-body">
+                        <p>In an era dominated by JavaScript frameworks and component libraries, it is easy to overlook the foundational technology that underpins every web page: HTML. Yet semantic HTML remains one of the most powerful tools in a developer's arsenal, directly influencing accessibility, search engine optimization, and long-term code maintainability.</p>
+
+                        <p>Semantic HTML refers to the practice of using HTML elements that clearly describe their meaning to both the browser and the developer. Elements like <code>&lt;article&gt;</code>, <code>&lt;section&gt;</code>, <code>&lt;nav&gt;</code>, <code>&lt;header&gt;</code>, and <code>&lt;footer&gt;</code> convey the purpose of the content they wrap, as opposed to generic containers like <code>&lt;div&gt;</code> and <code>&lt;span&gt;</code> that carry no inherent meaning.</p>
+
+                        <h3>Accessibility Benefits</h3>
+                        <p>Screen readers and other assistive technologies rely heavily on semantic structure to navigate a page. When a developer uses a <code>&lt;nav&gt;</code> element, a screen reader can announce it as a navigation region, allowing visually impaired users to skip directly to the menu. Similarly, heading hierarchy (<code>&lt;h1&gt;</code> through <code>&lt;h6&gt;</code>) creates a logical document outline that assistive tools can present as a table of contents. Without proper semantics, users who depend on these tools face a disorienting, flat wall of text.</p>
+
+                        <h3>SEO Implications</h3>
+                        <p>Search engine crawlers parse HTML to understand content relevance and page structure. When content is wrapped in meaningful tags, crawlers can more accurately index the page. A <code>&lt;main&gt;</code> element signals the primary content area, helping search engines distinguish it from sidebars, headers, and footers. Structured data and rich snippets also depend on a well-organized HTML foundation.</p>
+
+                        <h3>Maintainability and Developer Experience</h3>
+                        <p>Semantic markup makes codebases significantly easier to read and maintain. A new developer joining a project can immediately understand the page structure by scanning the element names, reducing onboarding time and the risk of introducing bugs. Furthermore, semantic elements come with built-in browser behaviors — a <code>&lt;button&gt;</code> is focusable and keyboard-activable by default, while a styled <code>&lt;div&gt;</code> requires additional JavaScript to replicate the same functionality.</p>
+
+                        <h3>Looking Ahead</h3>
+                        <p>The HTML Living Standard continues to evolve. New elements and attributes are being proposed to address modern patterns like disclosure widgets, tabs, and tooltips natively. As the web platform matures, developers who invest in semantic foundations will find their applications are more resilient, more accessible, and better positioned for whatever the future holds. The lesson is clear: frameworks come and go, but well-structured HTML endures.</p>
+                    </div>
+                </article>
+            </div>
+        </section>
+
+        <!-- ===== CONTACT SECTION ===== -->
+        <section id="contact" class="section contact-section" aria-label="Contact">
+            <div class="container">
+                <h2 class="section-title fade-in">Get In Touch</h2>
+                <form id="contact-form" class="contact-form fade-in" novalidate aria-label="Contact form">
+                    <div class="form-group">
+                        <label for="name">Name <span class="required" aria-hidden="true">*</span></label>
+                        <input type="text" id="name" name="name" required autocomplete="name" aria-required="true" placeholder="Your full name">
+                        <span class="error-message" id="name-error" role="alert" aria-live="polite"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email <span class="required" aria-hidden="true">*</span></label>
+                        <input type="email" id="email" name="email" required autocomplete="email" aria-required="true" placeholder="you@example.com">
+                        <span class="error-message" id="email-error" role="alert" aria-live="polite"></span>
+                    </div>
+                    <div class="form-group">
+                        <label for="message">Message <span class="required" aria-hidden="true">*</span></label>
+                        <textarea id="message" name="message" rows="6" required aria-required="true" placeholder="How can I help you?"></textarea>
+                        <span class="error-message" id="message-error" role="alert" aria-live="polite"></span>
+                    </div>
+                    <button type="submit" class="btn btn-primary">Send Message</button>
+                    <div id="form-success" class="success-message" role="status" aria-live="polite" hidden>
+                        <p>Thank you! Your message has been sent successfully.</p>
+                    </div>
+                </form>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer class="site-footer" role="contentinfo">
+        <div class="container footer-inner">
+            <p>&copy; 2025 Alex Morgan. All rights reserved.</p>
+            <nav aria-label="Footer navigation">
+                <ul class="footer-links">
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About</a></li>
+                    <li><a href="#portfolio">Portfolio</a></li>
+                    <li><a href="#blog">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
